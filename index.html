@@ -4,7 +4,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
-  <title>صفحتي</title>
+  <title>الشركة العربية للتسويق </title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>نظام إدارة الأملاك والعقارات</title>
@@ -86,7 +86,7 @@ const G=[["التقارير",["rep"]],["إدارة العقارات",["bld","uni
 const RW="rep bld unit cli con doc pay exp tix ads brk com req ntf msg mob",RO={acct:"rep pay exp acc con cli ntf msg mob",staff:RW,view:RW};
 const can=k=>!RO[role]||RO[role].split(" ").includes(k),ed=()=>role!="view";
 function seed(){const t=n=>add(today(),-n);S={bld:[{id:"b1",name:"برج الواحة",city:"الرياض",type:"مختلط"}],
-cli:[{id:"c1",name:"عبدالله الدوسري",role:"مالك",phone:"0500000001",idno:"1000000001"},{id:"c2",name:"محمد العتيبي",role:"مستأجر",phone:"0500000002",idno:"1000000002"},{id:"c3",name:"سارة القحطاني",role:"مستأجر",phone:"0500000003",idno:"1000000003"}],
+cli:[{id:"c1",name:"خالد الدوسري",role:"مالك",phone:"0500000001",idno:"1000000001"},{id:"c2",name:"محمد العتيبي",role:"مستأجر",phone:"0500000002",idno:"1000000002"},{id:"c3",name:"سارة القحطاني",role:"مستأجر",phone:"0500000003",idno:"1000000003"}],
 unit:[{id:"u1",bld:"b1",no:"101",type:"شقة",area:120,rent:3500,owner:"c1"},{id:"u2",bld:"b1",no:"102",type:"شقة",area:140,rent:4200,owner:"c1"},{id:"u3",bld:"b1",no:"G1",type:"محل",area:60,rent:6000,owner:"c1"}],
 con:[{id:"k1",unit:"u1",tenant:"c2",start:t(3),end:add(today(),9),rent:3500},{id:"k2",unit:"u2",tenant:"c3",start:t(5),end:add(today(),1),rent:4200}],
 pay:[{id:"y1",con:"k1",amount:7000,date:t(2),method:"تحويل"},{id:"y2",con:"k2",amount:21000,date:t(4),method:"سداد"}],
